@@ -49,6 +49,6 @@ Instead of manually building columns, databases, and formulas from scratch, this
 ## Local Inference Setup & Optimization Notes
 
 * **Inference Stack:** Ollama + Hollama web UI (self-hosted on CasaOS / Ubuntu)
-* **Context Window (`OLLAMA_CONTEXT_LENGTH`):** `8192` tokens (balanced for high-res UI screenshots on 7 GB system RAM)
+* **Context Window (`OLLAMA_CONTEXT_LENGTH`):** `16384` tokens (balanced for high-res UI screenshots on 7 GB system RAM)
 * **Sampling Temperature:** `0.2` (prevents layout hallucinations and enforces strict structured output)
 * **KV Cache Optimization:** `OLLAMA_KV_CACHE_TYPE=q8_0` with `OLLAMA_FLASH_ATTENTION=1` to reduce working-memory overhead during vision analysis
